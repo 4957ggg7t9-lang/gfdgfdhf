@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "realwater",
+  "version": "${version}",
+  "name": "RealWater",
+  "description": "Realistic water: depth-based colour, wave-driven buoyancy, quadratic drag, density-based floating and sinking, surface ripples.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.realwater.RealWaterMod"],
+    "client": ["com.realwater.client.RealWaterClient"]
+  },
+  "mixins": ["realwater.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
